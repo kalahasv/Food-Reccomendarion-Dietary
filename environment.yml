@@ -1,0 +1,23 @@
+name: rec
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - jupyterlab
+  - notebook
+  - pandas
+  - pytorch
+  - pytorch-cuda=11.8
+  - torchaudio
+  - torchvision
+  - tqdm
+  - conda-forge::transformers
+  - h5py
+  - conda-forge::geopy
+  - seaborn
+  - plotly
+  - scikit-learn
+  - scikit-surprise
+  - lightning
+  - conda-forge::wandb
+prefix: C:\Users\ritwi\.conda\envs\rec
